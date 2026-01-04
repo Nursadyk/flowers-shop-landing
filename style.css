@@ -14,3 +14,6 @@ body {
 .hover-nav:hover {
   color: #1e1e1e;
 }
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
