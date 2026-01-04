@@ -1,0 +1,16 @@
+* {
+  outline: none;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: #1e1e1e80;
+  font-size: 18px;
+}
+.container {
+  margin: 0 auto;
+  padding: 0 12px;
+}
+.hover-nav:hover {
+  color: #1e1e1e;
+}
